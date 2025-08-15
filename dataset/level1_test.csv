@@ -1,0 +1,207 @@
+question,expected_answer,source_paths
+ce1.xml 파일에 설정된 장비의 호스트네임(hostname)은 무엇입니까?,CE1,ce1.xml
+ce2.xml 파일에 설정된 장비의 호스트네임(hostname)은 무엇입니까?,CE2,ce2.xml
+ce1.xml 파일에 설정된 IOS 버전(version)은 무엇입니까?,15.4,ce1.xml
+sample7.xml 파일에서 장비의 관리 IP 주소(address)는 무엇입니까?,172.16.1.130,sample7.xml
+sample7.xml 파일에서 GigabitEthernet0/0/0/2 인터페이스의 IP 주소는 무엇입니까?,10.1.15.1,sample7.xml
+sample7.xml 파일에서 Loopback0 인터페이스의 IP 주소는 무엇입니까?,1.1.1.1,sample7.xml
+ce1.xml 파일에서 Ethernet0/1 인터페이스의 IP 주소는 무엇입니까?,192.168.10.1,ce1.xml
+sample7.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 설명(description)은 무엇입니까?,Core-facing interface,sample7.xml
+ce2.xml 파일에서 BGP AS 번호(as-no)는 무엇입니까?,65003,ce2.xml
+sample8.xml 파일에서 BGP AS 번호는 무엇입니까?,65000,sample8.xml
+ce1.xml 파일에서 SSH 버전은 무엇으로 설정되어 있습니까?,2,ce1.xml
+ce1.xml 파일에서 사용자 'nso'의 권한 레벨(privilege)은 무엇입니까?,15,ce1.xml
+ce1.xml 파일에서 네트워크 도메인 이름은 무엇입니까?,examdomain.com,ce1.xml
+ce1.xml 파일에서 HTTP 서버가 비활성화되어 있습니까? (true/false로 답하세요),true,ce1.xml
+ce2.xml 파일에서 HTTP 보안 서버(secure-server)가 비활성화되어 있습니까? (true/false로 답하세요),true,ce2.xml
+ce1.xml 파일에서 시간대(timezone)의 zone 설정은 무엇입니까?,KST,ce1.xml
+ce1.xml 파일에서 사용자 'nso'의 패스워드 암호화 타입은 무엇입니까?,5,ce1.xml
+ce1.xml 파일에서 VTY 라인의 전송 입력 방식(transport input)은 무엇입니까?,ssh,ce1.xml
+sample7.xml 파일에서 사용자 'nso'는 어떤 그룹에 속해 있습니까? (첫 번째 그룹명을 답하세요),cisco-support,sample7.xml
+sample9.xml 파일에서 장비의 관리 IP 주소는 무엇입니까?,172.16.1.132,sample9.xml
+sample8.xml 파일에서 OSPF 프로세스 이름(name)은 무엇입니까?,1,sample8.xml
+sample8.xml 파일에서 OSPF 영역(area) ID는 무엇입니까?,0,sample8.xml
+sample7.xml 파일에서 L2VPN xconnect 그룹 이름은 무엇입니까?,L2VPN_Group,sample7.xml
+sample7.xml 파일에서 GigabitEthernet0/0/0/1.100 서브인터페이스의 VLAN ID는 무엇입니까?,100,sample7.xml
+sample10.xml 파일에서 GigabitEthernet0/0/0/1.400 서브인터페이스의 VLAN ID는 무엇입니까?,400,sample10.xml
+sample7.xml 파일에서 BGP VRF 이름은 무엇입니까?,exam-l3vpn,sample7.xml
+sample7.xml 파일에서 VRF 'exam-l3vpn'의 Route Distinguisher(rd) 값은 무엇입니까?,65000:1000,sample7.xml
+sample7.xml 파일에서 SNMP 커뮤니티 이름(snmpCommunityName)은 무엇입니까?,public,sample7.xml
+sample10.xml 파일에서 GigabitEthernet0/0/0/1.400 인터페이스의 IP 주소는 무엇입니까?,192.168.4.10,sample10.xml
+sample7.xml 파일에서 GigabitEthernet0/0/0/1.100 인터페이스의 설명(description)은 무엇입니까?,CE-facing subinterface,sample7.xml
+sample10.xml 파일에서 장비의 관리 IP 주소는 무엇입니까?,172.16.1.133,sample10.xml
+ce1.xml 파일에서 enable password의 secret 값은 무엇입니까?,12345678,ce1.xml
+ce2.xml 파일에서 enable password의 secret 값은 무엇입니까?,12345678,ce2.xml
+ce1.xml 파일에서 multilink bundle-name은 무엇입니까?,authenticated,ce1.xml
+ce2.xml 파일에서 multilink bundle-name은 무엇입니까?,authenticated,ce2.xml
+sample7.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,sample7.xml
+sample8.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,sample8.xml
+sample9.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,sample9.xml
+sample10.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,sample10.xml
+sample7.xml 파일에서 disk status config의 minor 임계값은 무엇입니까?,80,sample7.xml
+sample8.xml 파일에서 disk status config의 severe 임계값은 무엇입니까?,90,sample8.xml
+sample9.xml 파일에서 disk status config의 critical 임계값은 무엇입니까?,95,sample9.xml
+sample10.xml 파일에서 memory status config의 recovery_enabled 설정은 무엇입니까?,false,sample10.xml
+sample7.xml 파일에서 FPD auto-upgrade 상태는 무엇입니까?,disable,sample7.xml
+ce1.xml 파일에서 config-register 값은 무엇입니까?,0x0,ce1.xml
+ce2.xml 파일에서 config-register 값은 무엇입니까?,0x0,ce2.xml
+sample8.xml 파일에서 사용자 'nso'의 GID는 무엇입니까?,100,sample8.xml
+sample9.xml 파일에서 사용자 'nso'의 homedir 경로는 무엇입니까?,/var/confd/homes/nso,sample9.xml
+sample10.xml 파일에서 사용자 'nso'의 ssh_keydir 경로는 무엇입니까?,/var/confd/homes/nso/.ssh,sample10.xml
+ce1.xml 파일에서 logging buffered의 severity-level은 무엇입니까?,debugging,ce1.xml
+ce2.xml 파일에서 logging console의 severity-level은 무엇입니까?,debugging,ce2.xml
+sample7.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,sample7.xml
+sample8.xml 파일에서 'root-system' 그룹에 속한 사용자는 누구입니까? (nso 제외),%%__system_user__%%,sample8.xml
+ce1.xml 파일에서 service timestamps debug의 형식은 무엇입니까?,datetime,ce1.xml
+ce2.xml 파일에서 service timestamps log에 msec 설정이 되어있습니까?,true,ce2.xml
+sample9.xml 파일에서 memory status config의 minor 임계값은 무엇입니까?,80,sample9.xml
+sample10.xml 파일에서 memory status config의 severe 임계값은 무엇입니까?,90,sample10.xml
+ce1.xml 파일에서 사용자 'nso'의 secret type은 무엇입니까?,5,ce1.xml
+ce2.xml 파일에서 사용자 'nso'의 secret type은 무엇입니까?,5,ce2.xml
+ce1.xml 파일에서 enable secret의 type은 무엇입니까?,5,ce1.xml
+ce2.xml 파일에서 enable secret의 type은 무엇입니까?,5,ce2.xml
+sample7.xml 파일에서 'aaa-r' 그룹의 GID는 무엇입니까?,100,sample7.xml
+sample8.xml 파일에서 'aaa-r' 그룹의 GID는 무엇입니까?,100,sample8.xml
+sample9.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,sample9.xml
+sample10.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,sample10.xml
+ce1.xml 파일의 장비 이름(name) 태그는 무엇입니까?,CE1,ce1.xml
+ce2.xml 파일의 장비 이름(name) 태그는 무엇입니까?,CE2,ce2.xml
+ce1.xml 파일에서 clock timezone의 hours 설정은 무엇입니까?,9,ce1.xml
+ce2.xml 파일에서 clock timezone의 minutes 설정은 무엇입니까?,0,ce2.xml
+ce1.xml 파일에서 authgroup 설정은 무엇입니까?,kreonet,ce1.xml
+ce2.xml 파일에서 authgroup 설정은 무엇입니까?,kreonet,ce2.xml
+ce1.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,ce1.xml
+ce2.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,ce2.xml
+sample7.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,sample7.xml
+sample8.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,sample8.xml
+sample9.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,sample9.xml
+ce2.xml 파일에서 SSH 버전은 무엇으로 설정되어 있습니까?,2,ce2.xml
+ce2.xml 파일에서 사용자 'nso'의 권한 레벨(privilege)은 무엇입니까?,15,ce2.xml
+ce2.xml 파일에서 IP domain name은 무엇입니까?,examdomain.com,ce2.xml
+ce2.xml 파일에서 HTTP 서버는 비활성화되어 있습니까?,true,ce2.xml
+ce2.xml 파일에서 HTTPS secure-server는 비활성화되어 있습니까?,true,ce2.xml
+sample7.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,sample7.xml
+sample8.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,sample8.xml
+sample9.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,sample9.xml
+sample10.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,sample10.xml
+ce1.xml 파일에서 SSH host-key 알고리즘은 무엇입니까?,ssh-rsa,ce1.xml
+ce2.xml 파일에서 SSH host-key 알고리즘은 무엇입니까?,ssh-rsa,ce2.xml
+ce1.xml 파일에서 device-type의 protocol은 무엇입니까?,ssh,ce1.xml
+ce2.xml 파일에서 device-type의 protocol은 무엇입니까?,ssh,ce2.xml
+ce1.xml 파일에서 VTY line의 login 방식은 무엇입니까?,local,ce1.xml
+ce2.xml 파일에서 VTY line의 login 방식은 무엇입니까?,local,ce2.xml
+ce1.xml 파일에서 VTY password secret 값은 무엇입니까?,12345678,ce1.xml
+ce2.xml 파일에서 VTY password secret 값은 무엇입니까?,12345678,ce2.xml
+ce1.xml 파일에서 VTY의 first line 번호는 무엇입니까?,0,ce1.xml
+ce1.xml 파일에서 VTY의 last line 번호는 무엇입니까?,4,ce1.xml
+ce2.xml 파일에서 VTY의 first line 번호는 무엇입니까?,0,ce2.xml
+ce2.xml 파일에서 VTY의 last line 번호는 무엇입니까?,4,ce2.xml
+ce1.xml 파일에서 IP forward-protocol nd가 설정되어 있습니까?,true,ce1.xml
+ce2.xml 파일에서 IP forward-protocol nd가 설정되어 있습니까?,true,ce2.xml
+ce1.xml 파일에서 IP CEF가 활성화되어 있습니까?,true,ce1.xml
+ce2.xml 파일에서 IP CEF가 활성화되어 있습니까?,true,ce2.xml
+sample7.xml 파일에서 'root-system' 그룹에 'nso' 사용자가 포함되어 있습니까?,true,sample7.xml
+sample8.xml 파일에서 'root-system' 그룹에 'nso' 사용자가 포함되어 있습니까?,true,sample8.xml
+sample9.xml 파일에서 'root-system' 그룹에 'nso' 사용자가 포함되어 있습니까?,true,sample9.xml
+ce1.xml 파일에서 Ethernet0/0.100 인터페이스의 IP 주소는 무엇입니까?,192.168.1.11,ce1.xml
+ce2.xml 파일에서 Ethernet0/0.100 인터페이스의 IP 주소는 무엇입니까?,192.168.3.11,ce2.xml
+ce1.xml 파일에서 Ethernet0/0.100 인터페이스의 VLAN ID는 무엇입니까?,100,ce1.xml
+ce2.xml 파일에서 Ethernet0/0.100 인터페이스의 VLAN ID는 무엇입니까?,300,ce2.xml
+ce1.xml 파일에서 Ethernet0/2 인터페이스의 IP 주소는 무엇입니까?,172.16.1.41,ce1.xml
+ce2.xml 파일에서 Ethernet0/2 인터페이스의 IP 주소는 무엇입니까?,172.16.1.41,ce2.xml
+ce2.xml 파일에서 Ethernet0/1 인터페이스의 IP 주소는 무엇입니까?,192.168.30.1,ce2.xml
+sample8.xml 파일에서 Loopback0 인터페이스의 IP 주소는 무엇입니까?,2.2.2.2,sample8.xml
+sample9.xml 파일에서 Loopback0 인터페이스의 IP 주소는 무엇입니까?,3.3.3.3,sample9.xml
+sample8.xml 파일에서 MgmtEth0/RP0/CPU0/0 인터페이스의 IP 주소는 무엇입니까?,172.16.1.131,sample8.xml
+sample9.xml 파일에서 MgmtEth0/RP0/CPU0/0 인터페이스의 IP 주소는 무엇입니까?,172.16.1.132,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 설명(description)은 무엇입니까?,Core-facing interface,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 설명(description)은 무엇입니까?,Core-facing interface,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 IP 주소는 무엇입니까?,10.1.13.2,sample8.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/2 인터페이스의 IP 주소는 무엇입니까?,10.1.27.1,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/2 인터페이스의 IP 주소는 무엇입니까?,10.1.27.2,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/1.200 서브인터페이스의 VLAN ID는 무엇입니까?,200,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/1.300 서브인터페이스의 VLAN ID는 무엇입니까?,300,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/1.200 서브인터페이스의 IP 주소는 무엇입니까?,192.168.2.10,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/1.300 서브인터페이스의 IP 주소는 무엇입니까?,192.168.3.10,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/1.200 서브인터페이스의 설명(description)은 무엇입니까?,CE-facing subinterface,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/1.300 서브인터페이스의 설명(description)은 무엇입니까?,CE-facing subinterface,sample9.xml
+ce1.xml 파일에서 Ethernet0/0.100 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,ce1.xml
+ce2.xml 파일에서 Ethernet0/0.100 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,ce2.xml
+sample8.xml 파일에서 Loopback0 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.255,sample8.xml
+sample9.xml 파일에서 Loopback0 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.255,sample9.xml
+ce1.xml 파일에서 Ethernet0/1 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,ce1.xml
+ce2.xml 파일에서 Ethernet0/1 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,ce2.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/2 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/3 인터페이스가 shutdown 되어 있습니까?,true,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/3 인터페이스가 shutdown 되어 있습니까?,true,sample9.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/0.1 서브인터페이스의 mode는 무엇입니까?,l2transport,sample9.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/0.1 서브인터페이스의 MTU는 무엇입니까?,1522,sample9.xml
+ce1.xml 파일에서 Ethernet0/3 인터페이스의 MOP xenabled 설정은 무엇입니까?,false,ce1.xml
+ce2.xml 파일에서 Ethernet0/3 인터페이스의 MOP xenabled 설정은 무엇입니까?,false,ce2.xml
+ce1.xml 파일에서 Ethernet0/0 인터페이스에 IP 주소가 설정되어 있습니까?,false,ce1.xml
+ce2.xml 파일에서 Ethernet0/0 인터페이스에 IP 주소가 설정되어 있습니까?,false,ce2.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/1.200 서브인터페이스에 VRF가 설정되어 있습니까?,true,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/1.300 서브인터페이스에 VRF가 설정되어 있습니까?,true,sample9.xml
+sample8.xml 파일에서 GigabitEthernet0/0/0/1.200 서브인터페이스에 설정된 VRF 이름은 무엇입니까?,exam-l3vpn,sample8.xml
+sample9.xml 파일에서 GigabitEthernet0/0/0/1.300 서브인터페이스에 설정된 VRF 이름은 무엇입니까?,exam-l3vpn,sample9.xml
+sample8.xml 파일에서 MgmtEth0/RP0/CPU0/0 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,sample8.xml
+sample9.xml 파일에서 MgmtEth0/RP0/CPU0/0 인터페이스의 서브넷 마스크는 무엇입니까?,255.255.255.0,sample9.xml
+ce1.xml 파일에서 BGP AS 번호는 무엇입니까?,65001,ce1.xml
+ce1.xml 파일에서 BGP neighbor의 IP 주소는 무엇입니까?,192.168.1.10,ce1.xml
+ce1.xml 파일에서 BGP neighbor의 remote-as는 무엇입니까?,65000,ce1.xml
+ce2.xml 파일에서 BGP neighbor의 IP 주소는 무엇입니까?,192.168.3.10,ce2.xml
+ce2.xml 파일에서 BGP neighbor의 remote-as는 무엇입니까?,65000,ce2.xml
+sample7.xml 파일에서 BGP AS 번호는 무엇입니까?,65000,sample7.xml
+sample10.xml 파일에서 BGP AS 번호는 무엇입니까?,65000,sample10.xml
+sample7.xml 파일에서 OSPF 프로세스 이름은 무엇입니까?,1,sample7.xml
+sample10.xml 파일에서 OSPF 프로세스 이름은 무엇입니까?,1,sample10.xml
+sample7.xml 파일에서 OSPF area ID는 무엇입니까?,0,sample7.xml
+sample10.xml 파일에서 OSPF area ID는 무엇입니까?,0,sample10.xml
+ce1.xml 파일에서 BGP log-neighbor-changes가 활성화되어 있습니까?,true,ce1.xml
+ce2.xml 파일에서 BGP log-neighbor-changes가 활성화되어 있습니까?,true,ce2.xml
+ce1.xml 파일에서 BGP IPv4 address-family의 af는 무엇입니까?,unicast,ce1.xml
+ce2.xml 파일에서 BGP IPv4 address-family의 af는 무엇입니까?,unicast,ce2.xml
+ce1.xml 파일에서 BGP network-address의 network 번호는 무엇입니까?,192.168.10.0,ce1.xml
+ce2.xml 파일에서 BGP network-address의 network 번호는 무엇입니까?,192.168.30.0,ce2.xml
+ce1.xml 파일에서 BGP VPNv4 address-family의 af는 무엇입니까?,unicast,ce1.xml
+ce2.xml 파일에서 BGP VPNv4 address-family의 af는 무엇입니까?,unicast,ce2.xml
+sample7.xml 파일에서 첫 번째 BGP neighbor의 IP 주소는 무엇입니까?,2.2.2.2,sample7.xml
+sample7.xml 파일에서 두 번째 BGP neighbor의 IP 주소는 무엇입니까?,3.3.3.3,sample7.xml
+sample7.xml 파일에서 세 번째 BGP neighbor의 IP 주소는 무엇입니까?,4.4.4.4,sample7.xml
+sample10.xml 파일에서 첫 번째 BGP neighbor의 IP 주소는 무엇입니까?,1.1.1.1,sample10.xml
+sample10.xml 파일에서 두 번째 BGP neighbor의 IP 주소는 무엇입니까?,2.2.2.2,sample10.xml
+sample10.xml 파일에서 세 번째 BGP neighbor의 IP 주소는 무엇입니까?,3.3.3.3,sample10.xml
+sample7.xml 파일에서 BGP neighbor들의 update-source는 무엇입니까?,Loopback0,sample7.xml
+sample10.xml 파일에서 BGP neighbor들의 update-source는 무엇입니까?,Loopback0,sample10.xml
+sample7.xml 파일에서 VRF 'exam-l3vpn'의 BGP neighbor IP 주소는 무엇입니까?,192.168.1.11,sample7.xml
+sample7.xml 파일에서 VRF 'exam-l3vpn'의 BGP neighbor remote-as는 무엇입니까?,65001,sample7.xml
+sample10.xml 파일에서 VRF 'exam-l3vpn'의 BGP neighbor IP 주소는 무엇입니까?,192.168.4.11,sample10.xml
+sample10.xml 파일에서 VRF 'exam-l3vpn'의 BGP neighbor remote-as는 무엇입니까?,65004,sample10.xml
+sample7.xml 파일에서 VRF에 connected 재분배가 설정되어 있습니까?,true,sample7.xml
+sample10.xml 파일에서 VRF에 static 재분배가 설정되어 있습니까?,true,sample10.xml
+sample7.xml 파일에서 MPLS LDP가 설정된 첫 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/0,sample7.xml
+sample7.xml 파일에서 MPLS LDP가 설정된 두 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/2,sample7.xml
+sample8.xml 파일에서 MPLS LDP가 설정된 첫 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/0,sample8.xml
+sample8.xml 파일에서 MPLS LDP가 설정된 두 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/2,sample8.xml
+sample10.xml 파일에서 MPLS LDP가 설정된 첫 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/0,sample10.xml
+sample10.xml 파일에서 MPLS LDP가 설정된 두 번째 인터페이스는 무엇입니까?,GigabitEthernet0/0/0/2,sample10.xml
+sample9.xml 파일에서 snmpCommunityIndex는 무엇입니까?,public,sample9.xml
+sample9.xml 파일에서 snmpCommunitySecurityName은 무엇입니까?,public,sample9.xml
+sample9.xml 파일에서 snmpCommunityStorageType은 무엇입니까?,permanent,sample9.xml
+sample9.xml 파일에서 첫 번째 snmpNotifyName은 무엇입니까?,std_v1_trap,sample9.xml
+sample9.xml 파일에서 'std_v2_inform'의 snmpNotifyType은 무엇입니까?,inform,sample9.xml
+sample9.xml 파일에서 'std_v2_trap'의 snmpNotifyType은 무엇입니까?,trap,sample9.xml
+sample9.xml 파일에서 snmpNotifyStorageType은 무엇입니까?,nonVolatile,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrName은 무엇입니까?,127.0.0.1 v1,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrTDomain은 무엇입니까?,1.3.6.1.6.1.1,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrTimeout은 무엇입니까?,1500,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrRetryCount는 무엇입니까?,3,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrParams는 무엇입니까?,target_v1,sample9.xml
+sample9.xml 파일에서 snmpTargetAddrMMS는 무엇입니까?,2048,sample9.xml
+sample7.xml 파일에서 call-home 서비스가 활성화되어 있습니까?,true,sample7.xml
+sample8.xml 파일에서 call-home 서비스가 활성화되어 있습니까?,true,sample8.xml
+sample10.xml 파일에서 call-home 서비스가 활성화되어 있습니까?,true,sample10.xml
+sample7.xml 파일에서 call-home profile 이름은 무엇입니까?,CiscoTAC-1,sample7.xml
+sample8.xml 파일에서 call-home transport-method는 무엇입니까?,http,sample8.xml
+sample10.xml 파일에서 xyzroot 값은 무엇입니까?,0,sample10.xml

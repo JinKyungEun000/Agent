@@ -1,0 +1,891 @@
+sample_idx,question,expected_answer,generated_answer,accuracy_score,generation_time,source_text_length,prompt_length
+0,ce1.xml 파일에 설정된 장비의 호스트네임(hostname)은 무엇입니까?,CE1,"CE1
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAA",1,2.9932241439819336,1500,1653
+1,ce2.xml 파일에 설정된 장비의 호스트네임(hostname)은 무엇입니까?,CE2,"CE2
+                1. CE2
+                2. 172.16.1.41
+                3. ssh
+                4. 22
+                5. 15.4
+                6. tailfned
+                7. cirmode
+                8. 15.4
+
+                이 질문에 대한 정답은 1번입니다.
+
+                이 문서를 참고하여, 다음 질문에",1,2.9874675273895264,1500,1653
+2,ce1.xml 파일에 설정된 IOS 버전(version)은 무엇입니까?,15.4,"1. 15.4
+                2. 15.4.1
+                3. 15.4.2
+                4. 15.4.3
+                5. 15.4.4
+                6. 15.4.5
+
+                7. 15.4.6
+                8. 15.4.7
+                9.",1,3.000065803527832,1500,1649
+3,sample7.xml 파일에서 장비의 관리 IP 주소(address)는 무엇입니까?,172.16.1.130,"sample7.xml 파일에서 장비의 관리 IP 주소(address)는 172.16.1.130입니다.
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>2",1,3.0092413425445557,1500,1656
+4,sample7.xml 파일에서 GigabitEthernet0/0/0/2 인터페이스의 IP 주소는 무엇입니까?,10.1.15.1,"<answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer>
+                <answer",0,3.008089780807495,1500,1670
+5,sample7.xml 파일에서 Loopback0 인터페이스의 IP 주소는 무엇입니까?,1.1.1.1,"[1] 172.16.1.130
+
+                [2] 172.16.1.131
+
+                [3] 172.16.1.132
+
+                [4] 172.16.1.133
+
+                [5] 172.16.1.134
+
+                [6] 172.",0,3.0106327533721924,1500,1657
+6,ce1.xml 파일에서 Ethernet0/1 인터페이스의 IP 주소는 무엇입니까?,192.168.10.1,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB3",0,3.006031036376953,1500,1655
+7,sample7.xml 파일에서 GigabitEthernet0/0/0/0 인터페이스의 설명(description)은 무엇입니까?,Core-facing interface,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,3.013462781906128,1500,1680
+8,ce2.xml 파일에서 BGP AS 번호(as-no)는 무엇입니까?,65003,"없음
+
+                오류 설명: 문서에서 BGP AS 번호(as-no)를 찾을 수 없습니다.
+                문서 내용을 다시 읽어보세요.
+                문서는 <config xmlns=""http://tail-f.com/ns/config/1.0"">라는 루트 노드를 가지고 있습니다.
+                <devices xmlns=""http://tail-f.com/ns/ncs"">로 시작합니다. 이는 ncs 네트워크 컨트롤러",0,3.007887125015259,1500,1647
+9,sample8.xml 파일에서 BGP AS 번호는 무엇입니까?,65000,"1. 65000
+                2. 65001
+                3. 65002
+                4. 65003
+                5. 65004
+                6. 65005
+                7. 65006
+                8. 65007
+                9. 65008",1,3.008373260498047,1500,1644
+10,ce1.xml 파일에서 SSH 버전은 무엇으로 설정되어 있습니까?,2,"1. 15.4
+                2. 6.109
+                3. 22
+                4. 1.0
+                5. 1.09
+                6. 10.0
+                7. 1.0.9
+                8. 1.0.9.1
+
+                정답은 1번입니다.
+
+                2번은 6.",1,3.0100812911987305,1500,1646
+11,ce1.xml 파일에서 사용자 'nso'의 권한 레벨(privilege)은 무엇입니까?,15,"오류: 문서에서 'nso'의 권한 레벨이 없습니다.
+                문서 내용:
+                    <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh",0,3.0112075805664062,1500,1658
+12,ce1.xml 파일에서 네트워크 도메인 이름은 무엇입니까?,examdomain.com,"1. cisco
+                2. cisco-ios
+                3. cisco-ios-cli
+                4. cisco-ios-cli-6.109
+                5. cisco-ios-6.109
+                6. cisco-ios-15.4
+                7. cisco
+                8. cisco-ios-15.4
+
+                정답: 8
+                9. cisco",0,3.017543315887451,1500,1642
+13,ce1.xml 파일에서 HTTP 서버가 비활성화되어 있습니까? (true/false로 답하세요),true,"false
+                설명: 문서에서 HTTP 서버가 활성화되어 있습니다. <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm",0,3.003218173980713,1500,1663
+14,ce2.xml 파일에서 HTTP 보안 서버(secure-server)가 비활성화되어 있습니까? (true/false로 답하세요),true,"false
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,2.9975180625915527,1500,1681
+15,ce1.xml 파일에서 시간대(timezone)의 zone 설정은 무엇입니까?,KST,"(다음에 답변을 작성해주세요)
+                [서버의 시간대 설정은 <timezone>태그에 의해 지정됨. <timezone> 태그의 속성은 zone, timezone, utc-timezone, utc-offset, timezone-name, timezone-name-override, timezone-name-override-override, timezone-name-override-override-override, timezone-name-override-override-override-override, timezone-name-override-override-override-override-",0,2.990682601928711,1500,1653
+16,ce1.xml 파일에서 사용자 'nso'의 패스워드 암호화 타입은 무엇입니까?,5,"1. None
+                2. ssh-rsa
+                3. aes-128-ctr
+                4. aes-256-ctr
+
+                정답: 3
+                4
+                1
+
+                답변: 3
+                4
+                1
+
+                설명: 이 문서에서 사용자 'nso'의 패스워드 암호화 타입은 'aes-256",1,2.987942695617676,1500,1653
+17,ce1.xml 파일에서 VTY 라인의 전송 입력 방식(transport input)은 무엇입니까?,ssh,"(빈칸에 답을 입력하세요.)
+                1. telnet
+                2. ssh
+                3. both
+                4. none
+
+                빈칸에 답을 입력하세요.
+                4
+                2
+                3
+                1
+                2
+                3
+                4
+                2
+                1
+                2
+
+                정답은 2입니다.
+                2",1,2.98586106300354,1500,1664
+18,sample7.xml 파일에서 사용자 'nso'는 어떤 그룹에 속해 있습니까? (첫 번째 그룹명을 답하세요),cisco-support,"1. 
+                2. 
+                3. 
+                4. 
+                5. 
+
+                정답: 3
+                1. nso
+                2. kr
+                3. kreonet
+                4. ssh
+                5. device
+
+                정답: 3
+                1. nso
+                2. kr
+                3. kreonet
+                4. ssh",0,2.994459390640259,1500,1670
+19,sample9.xml 파일에서 장비의 관리 IP 주소는 무엇입니까?,172.16.1.132,"1. 172.16.1.132
+                2. 172.16.1.133
+                3. 172.16.1.134
+                4. 172.16.1.135
+                5. 172.16.1.136
+                6. 172.",1,2.98886775970459,1500,1647
+20,sample8.xml 파일에서 OSPF 프로세스 이름(name)은 무엇입니까?,1,"[ ] 1. sample8
+                [ ] 2. sample8_ospf
+                [ ] 3. sample8_ospf_1
+                [ ] 4. sample8_ospf_2
+                [ ] 5. sample8_ospf_3
+                [ ] 6. sample8_ospf_4
+                [ ] 7. sample8_ospf_5
+                [ ] 8. sample8",1,2.987887144088745,1500,1653
+21,sample8.xml 파일에서 OSPF 영역(area) ID는 무엇입니까?,0,"1. 10.0.0.0
+                2. 10.0.1.0
+                3. 10.0.2.0
+                4. 10.0.3.0
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample8</",1,2.993131399154663,1500,1651
+22,sample7.xml 파일에서 L2VPN xconnect 그룹 이름은 무엇입니까?,L2VPN_Group,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,2.9842050075531006,1500,1655
+23,sample7.xml 파일에서 GigabitEthernet0/0/0/1.100 서브인터페이스의 VLAN ID는 무엇입니까?,100,"100
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key",1,2.995518922805786,1500,1678
+24,sample10.xml 파일에서 GigabitEthernet0/0/0/1.400 서브인터페이스의 VLAN ID는 무엇입니까?,400,"<answer>
+                10
+                </answer>
+                <hint>
+                VLAN ID는 10입니다.
+                </hint>
+                <explanation>
+                VLAN ID는 10입니다.
+                </explanation>
+                <note>
+                파일에서 발견된 VLAN ID는 10입니다.
+                </note>
+                <related>
+                <related-link>https://example.com/sample10.xml</related-link>
+                </related>
+                
+                <config",0,2.9928226470947266,1500,1679
+25,sample7.xml 파일에서 BGP VRF 이름은 무엇입니까?,exam-l3vpn,"(다시 작성)
+                1. XML 문서의 모든 요소를 검사하여 BGP VRF 이름을 찾습니다.
+                2. BGP VRF 이름은 <vrf> 요소에 있는 <name> 속성에 있습니다.
+                3. BGP VRF 이름은 <vrf> 요소의 <name> 속성에 정의되어 있습니다.
+
+                4. BGP VRF 이름은 <vrf>",0,2.9920871257781982,1500,1645
+26,sample7.xml 파일에서 VRF 'exam-l3vpn'의 Route Distinguisher(rd) 값은 무엇입니까?,65000:1000,"제시된 문서에서 VRF 'exam-l3vpn'의 Route Distinguisher(rd) 값은 찾을 수 없습니다.
+                제시된 문서에서 VRF 'exam-l3vpn'의 Route Distinguisher(rd) 값은 찾을 수 없습니다.
+                제시된 문서에서 VRF 'exam-l3vpn'의 Route Distinguisher(rd) 값은 없습니다.
+                제시된 문서에서 VRF 'exam-l3vpn'의 Route Distingu",0,2.9711368083953857,1500,1678
+27,sample7.xml 파일에서 SNMP 커뮤니티 이름(snmpCommunityName)은 무엇입니까?,public,"[A] snmpCommunityName
+                [B] snmpCommunityName
+                [C] snmpCommunityName
+                [D] snmpCommunityName
+                [E] snmpCommunityName
+                [F] snmpCommunityName
+                [G] snmpCommunityName
+                [H] snmpCommunityName
+                [I] snmpCommunityName
+                [J] snmpCommunityName
+
+                [K] snmpCommunityName",0,2.9743640422821045,1500,1666
+28,sample10.xml 파일에서 GigabitEthernet0/0/0/1.400 인터페이스의 IP 주소는 무엇입니까?,192.168.4.10,"172.16.1.133
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample10</name>       <address>172.16.1.133</address>       <port>22</port>       <ssh>         <host-key>           <algorithm",0,2.967869520187378,1500,1675
+29,sample7.xml 파일에서 GigabitEthernet0/0/0/1.100 인터페이스의 설명(description)은 무엇입니까?,CE-facing subinterface,"[1] 172.16.1.130
+                [2] 22
+                [3] ssh
+                [4] 100
+                [5] 172.16.1.130/24
+                [6] 100.0.0.1
+                [7] 100.0.0.100
+                [8]",0,2.969865083694458,1500,1684
+30,sample10.xml 파일에서 장비의 관리 IP 주소는 무엇입니까?,172.16.1.133,"(1) 172.16.1.133
+                (2) 172.16.1.134
+                (3) 172.16.1.135
+                (4) 172.16.1.136
+                (5) 172.16.1.137
+                (6) 172.16",1,2.9634721279144287,1500,1648
+31,ce1.xml 파일에서 enable password의 secret 값은 무엇입니까?,12345678,"제출
+
+                (정답: ""secrets 123456"")
+                (정답: ""secrets 123456789"")
+                (정답: ""secrets 12345678"")
+                (정답: ""secrets 1234567890"")
+
+                (정답: ""secrets 123456789012"")",1,2.9697022438049316,1500,1656
+32,ce2.xml 파일에서 enable password의 secret 값은 무엇입니까?,12345678,"____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                ____
+                __",0,2.978797674179077,1500,1656
+33,ce1.xml 파일에서 multilink bundle-name은 무엇입니까?,authenticated,"없음
+
+                설명: XML 문서의 내용을 분석하여 multilink bundle-name을 찾아주세요.
+
+                XML 문서의 내용:
+                    <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port",0,2.9829928874969482,1500,1652
+34,ce2.xml 파일에서 multilink bundle-name은 무엇입니까?,authenticated,"제출
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수] 
+
+                [필수]",0,2.985659599304199,1500,1652
+35,sample7.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,"1. 1000
+                2. 1001
+                3. 1002
+                4. 1003
+
+                이 문서에서 사용자 'nso'의 UID는 무엇입니까?
+                1. 1000
+                2. 1001
+                3. 1002
+                4. 1003
+
+                문서",0,2.9836413860321045,1500,1649
+36,sample8.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,"<result>
+                    <answer>23</answer>
+                </result>
+
+                <error>
+                    <message>문서에서 'nso'의 UID를 찾을 수 없습니다.</message>
+                </error>
+                <noanswer>
+                    <message>문서에서 'nso'의 UID를 찾을 수 없습니다.</message>
+                </noanswer>
+                <end>
+                </end>
+                </config>
+
+                <config xmlns=""http://tail-f.com",0,2.985830545425415,1500,1649
+37,sample9.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,"<answer>
+                    <result>NO</result>
+                </answer>
+                <explanation>
+                    <text>sample9.xml 파일에 'nso' 사용자가 정의된 정보가 없습니다.</text>
+                </explanation>
+                <reason>
+                    <text>sample9.xml 파일에서 'nso' 사용자의 UID는 정의되지 않았습니다.</text>
+                </explanation>
+                <conclusion>
+                    <text>sample9.xml 파일에서 사용",0,2.993008852005005,1500,1649
+38,sample10.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?,9000,"없음
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample10</name>       <address>172.16.1.133</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <",0,2.9962663650512695,1500,1650
+39,sample7.xml 파일에서 disk status config의 minor 임계값은 무엇입니까?,80,"80
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data",1,2.9910683631896973,1500,1664
+40,sample8.xml 파일에서 disk status config의 severe 임계값은 무엇입니까?,90,"90
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample8</name>       <address>172.16.1.131</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data",1,2.9934656620025635,1500,1665
+41,sample9.xml 파일에서 disk status config의 critical 임계값은 무엇입니까?,95,"95
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample9</name>       <address>172.16.1.132</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data",1,2.9933524131774902,1500,1667
+42,sample10.xml 파일에서 memory status config의 recovery_enabled 설정은 무엇입니까?,false,"1
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample10</name>       <address>172.16.1.133</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data",0,2.991594076156616,1500,1677
+43,sample7.xml 파일에서 FPD auto-upgrade 상태는 무엇입니까?,disable,"FPD auto-upgrade 상태는 disable입니다.
+                질문: sample7.xml 파일에서 memory_status_config의 critical 값은 무엇입니까?
+
+                답변: memory_status_config의 critical 값은 95입니다.
+                질문: sample7.xml 파일에서 disk_status_config의 minor 값은 무엇입니까?
+
+                답변: disk_status_config의 minor 값은 80입니다.
+                질문: sample7.xml 파일에서 device-type의 cli의 protocol 값은 무엇입니까?
+
+                답변",1,2.989985227584839,1500,1654
+44,ce1.xml 파일에서 config-register 값은 무엇입니까?,0x0,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB3",0,2.987900495529175,1500,1648
+45,ce2.xml 파일에서 config-register 값은 무엇입니까?,0x0,"1. 15.4
+                2. 10.0
+                3. 10.1
+                4. 6.109
+
+                정답: 4
+                5. 6.109
+
+                정답: 4
+                5. 6.109
+
+                정답: 4
+                5. 6.109
+
+                정답:",0,2.9871017932891846,1500,1648
+46,sample8.xml 파일에서 사용자 'nso'의 GID는 무엇입니까?,100,"<result>
+                    <answer>4</answer>
+                </result>
+                <explanation>
+                    <text>XML 문서에서 사용자 'nso'의 GID는 4입니다.</text>
+                </explanation>
+                <sources>
+                    <source>sample8.xml</source>
+                </sources>
+                <related_questions>
+                    <question>sample8.xml 파일에서 사용자 'nso'의 UID는 무엇입니까?</question>
+                    <question",0,2.98569393157959,1500,1649
+47,sample9.xml 파일에서 사용자 'nso'의 homedir 경로는 무엇입니까?,/var/confd/homes/nso,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample9</name>       <address>172.16.1.132</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,2.989614725112915,1500,1656
+48,sample10.xml 파일에서 사용자 'nso'의 ssh_keydir 경로는 무엇입니까?,/var/confd/homes/nso/.ssh,"<answer>
+                    <answer>sample10.xml 파일에서 사용자 'nso'의 ssh_keydir 경로는 </answer>
+                </answer>
+                <hint>
+                    <hint>document에서 사용자 'nso'의 ssh_keydir 경로를 찾으세요.</hint>
+                </hint>
+                <search>
+                    <search>ssh_keydir</search>
+                </search>
+
+                <search_result>
+                    <search_result>sample10.xml",0,2.988842487335205,1500,1660
+49,ce1.xml 파일에서 logging buffered의 severity-level은 무엇입니까?,debugging,"정답을 입력하세요.
+
+                A) debug
+                B) warning
+                C) info
+                D) error
+                E) none
+
+                정답: B
+                설명: 문서에서 logging buffered의 severity-level은 warning 입니다.
+                이 설명은 문서에 기재된 내용과 다릅니다.
+
+                질문: ce1.xml 파일에서 logging buffered의 severity-level은 무엇입니까?
+
+                답변: 
+                정답을 입력하세요.
+
+                A",0,2.987353801727295,1500,1663
+50,ce2.xml 파일에서 logging console의 severity-level은 무엇입니까?,debugging,"빠르게 답변해주세요. 정답은 하나입니다.
+                A) debug
+                B) informational
+                C) warning
+                D) error
+                E) trace
+                F) notice
+
+                정답: B
+                설명: CE2.xml에서 <log> 태그 안에 <datetime> 태그가 있습니다. 이는 시스템 시간을 나타내는 태그이므로 logging console의 severity-level은 informational입니다.",0,2.988186836242676,1500,1662
+51,sample7.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,"1. 4000
+                2. 2000
+                3. 1000
+                4. 5000
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.1",1,2.9873437881469727,1500,1652
+52,sample8.xml 파일에서 'root-system' 그룹에 속한 사용자는 누구입니까? (nso 제외),%%__system_user__%%,"제시된 문서는 Cisco IOS XR에서 사용되는 XML 구성 파일입니다. 이 파일은 네트워크 장치의 설정을 정의하고 있으며, 주로 네트워크 장치의 구성 정보를 저장합니다. 'root-system' 그룹에 속한 사용자는 'root' 사용자입니다. 
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns",0,2.9877922534942627,1500,1668
+53,ce1.xml 파일에서 service timestamps debug의 형식은 무엇입니까?,datetime,"정답은 <service>의 <timestamps> 요소의 <debug> 요소의 <datetime> 요소에서 찾을 수 있습니다.
+
+                이 문서의 <service> 요소의 <timestamps> 요소의 <debug> 요소의 <datetime> 요소는 어떤 형식을 사용하고 있는가?
+
+                정답: msec
+                </config>
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http",1,2.9963274002075195,1500,1659
+54,ce2.xml 파일에서 service timestamps log에 msec 설정이 되어있습니까?,true,"네, service timestamps log에 msec 설정이 되어 있습니다. 
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>",0,2.9844343662261963,1500,1663
+55,sample9.xml 파일에서 memory status config의 minor 임계값은 무엇입니까?,80,"80
+                <answer>
+                <answer>80</answer>
+                </answer>
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample9</name>       <address>172.16.1.132</address>       <port>22</port>       <ssh>         <",1,2.974940299987793,1500,1666
+56,sample10.xml 파일에서 memory status config의 severe 임계값은 무엇입니까?,90,"90
+                sample10.xml 파일에서 disk status config의 severe 임계값은 무엇입니까?
+
+                답변: 90
+                sample10.xml 파일에서 disk status config의 critical 임계값은 무엇입니까?
+
+                답변: 95
+                sample10.xml 파일에서 memory status config의 critical 임계값은 무엇입니까?
+
+                답변: 95
+                sample10.xml 파일에서 disk status config의 minor",1,2.9852144718170166,1500,1668
+57,ce1.xml 파일에서 사용자 'nso'의 secret type은 무엇입니까?,5,"(예: ""SSH"", ""Telnet"", ""None"")
+                1. SSH
+                2. Telnet
+                3. None
+                4. None
+
+                답변을 선택해주세요.
+                1
+                2
+                3
+                4
+                5
+                6
+                7
+                8
+                9
+                10
+                11
+                12",1,3.0027732849121094,1500,1653
+58,ce2.xml 파일에서 사용자 'nso'의 secret type은 무엇입니까?,5,"(주석: 이 문서는 제작자의 편의를 위해 부분적으로만 표시되었습니다. 실제 문서는 더 많은 정보를 포함합니다.)
+
+                1) password
+                2) sha1
+                3) md5
+                4) aes
+                5) sha256
+                6) aes-256
+                7) none
+                8) rsa
+
+                정답은 7번입니다",1,2.973864793777466,1500,1653
+59,ce1.xml 파일에서 enable secret의 type은 무엇입니까?,5,"(다음에 답변을 입력해주세요.)
+
+                이 파일의 enable secret은 없음
+                enable secret이 존재하지 않습니다.
+                enable secret은 없음
+                enable secret이 없습니다.
+                enable secret이 없음
+                enable secret이 없음
+                enable secret이 없습니다.
+
+                (정답: enable secret이 없음)
+                (정답: enable secret이 없습니다.)
+                (정답: enable secret이 없음)
+                (정답:",0,2.971222162246704,1500,1650
+60,ce2.xml 파일에서 enable secret의 type은 무엇입니까?,5,"1. plaintext
+                2. encrypted
+                3. aes
+                4. none
+
+                정답: 2
+                설명: 
+                1. plaintext
+                2. encrypted
+                3. aes
+                4. none
+
+                문서 내용: 
+                    <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device",0,2.9709272384643555,1500,1650
+61,sample7.xml 파일에서 'aaa-r' 그룹의 GID는 무엇입니까?,100,"<answer>
+                </answer>
+                <hint>
+                </hint>
+                <correct>
+                </correct>
+                <wrong>
+                </wrong>
+                <explanation>
+                </explanation>
+                <solution>
+                </solution>
+                <note>
+                </note>
+                <testcase>
+                </testcase>
+                <related>
+                </related>
+                <test>
+                </test>
+
+            </config>
+            <config xmlns=""http://tail-f.com/ns",0,3.0012311935424805,1500,1650
+62,sample8.xml 파일에서 'aaa-r' 그룹의 GID는 무엇입니까?,100,"1000
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample8</name>       <address>172.16.1.131</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <",1,3.0026590824127197,1500,1650
+63,sample9.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,"<answer>
+                    <text>
+                        GID가 1000인 'admin-r' 그룹이 있습니다.
+                    </text>
+                </answer>
+
+                <check>
+                    <correct>correct</correct>
+                    <explanation>
+                        <text>
+                            <answer>
+                                <text>
+                                    GID가 1000인 'admin-r' 그룹이 있습니다.
+                                </text>
+                            </answer>
+                        </text>
+                    </explanation",1,2.9798696041107178,1500,1652
+64,sample10.xml 파일에서 'admin-r' 그룹의 GID는 무엇입니까?,100,"(다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다 다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요.)
+                (다음에 답을 입력하세요",0,2.9821548461914062,1500,1653
+65,ce1.xml 파일의 장비 이름(name) 태그는 무엇입니까?,CE1,"CE1
+                설명: CE1 XML 문서에서 <name> 태그는 CE1로 설정되어 있습니다.
+                설명: CE1 XML 문서에서 <name> 태그는 CE1로 설정되어 있습니다.
+
+                <device> 태그는 어떻게 되는가요?
+
+                답변: CE1
+                설명: <device> 태그 안의 <name> 태그는 CE1로 설정되어 있습니다.
+                설명: CE1 XML 문서에서",1,2.981963872909546,1500,1644
+66,ce2.xml 파일의 장비 이름(name) 태그는 무엇입니까?,CE2,"CE2
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAA",1,2.976679563522339,1500,1644
+67,ce1.xml 파일에서 clock timezone의 hours 설정은 무엇입니까?,9,"10
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>",0,2.9734432697296143,1500,1655
+68,ce2.xml 파일에서 clock timezone의 minutes 설정은 무엇입니까?,0,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB3",1,2.984274387359619,1500,1657
+69,ce1.xml 파일에서 authgroup 설정은 무엇입니까?,kreonet,"authgroup 설정은 kreonet입니다.
+                답변: authgroup 설정은 kreonet입니다.
+
+                질문: ce1.xml 파일에서 device-type 설정은 무엇입니까?
+
+                답변: cli
+                답변: cli
+
+                질문: ce1.xml 파일에서 port 설정은 무엇입니까?
+
+                답변: 22
+                답변: 22
+
+                질문: ce1.xml 파일에서 device 설정의 port 설정은 무엇입니까?
+
+                답변: 22",1,2.9773294925689697,1500,1643
+70,ce2.xml 파일에서 authgroup 설정은 무엇입니까?,kreonet,"CE2.xml 파일에서 authgroup 설정은 <authgroup>kreonet</authgroup>입니다.
+                이는 정확한 답입니다.
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>2",1,2.9813406467437744,1500,1643
+71,ce1.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,"admin-state는 unlocked입니다.
+
+                정답: 맞습니다.
+                설명: device의 state 내부에 admin-state가 있습니다. admin-state는 unlocked입니다.
+                질문: ce1.xml 파일에서 device의 hostname은 무엇입니까?
+
+                답변: CE1입니다.
+
+                정답: 맞습니다.
+                설명: device의 hostname은 CE1입니다.
+                질문: ce1.xml 파일에서 device의 port는 무엇입니까?
+
+                답변: 22입니다.
+
+                정",1,2.9859864711761475,1500,1656
+72,ce2.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,"정답: unlocked
+
+                정답: admin-state는 unlocked 입니다.
+                정답: unlocked
+
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답: unlocked
+                정답:",1,2.9897537231445312,1500,1656
+73,sample7.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,"admin-state는 unlocked입니다.
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample7</name>       <address>172.16.1.130</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <",1,2.9882729053497314,1500,1660
+74,sample8.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,"sample8.xml 파일에서 device state의 admin-state는 unlocked 입니다.
+                sample8.xml 파일에서 device state의 admin-state는 locked 입니다.
+                sample8.xml 파일에서 device state의 admin-state는 default 입니다.
+                sample8.xml 파일에서 device state의 admin-state는 notset 입니다.
+                sample8.xml 파일에서 device state의 admin-state는 없음입니다.
+
+                정답: unlocked
+                1. unlocked
+                2. locked",1,2.980078935623169,1500,1660
+75,sample9.xml 파일에서 device state의 admin-state는 무엇입니까?,unlocked,"admin-state는 unlocked 입니다.
+
+                질문: sample9.xml 파일에서 device의 name은 무엇입니까?
+
+                답변: sample9 입니다.
+
+                질문: sample9.xml 파일에서 device의 port는 무엇입니까?
+
+                답변: 22 입니다.
+
+                질문: sample9.xml 파일에서 device의 address는 무엇입니까?
+
+                답변: 172.16.1.132 입니다.
+
+                질문: sample9.xml 파일에서 device",1,2.9796102046966553,1500,1660
+76,ce2.xml 파일에서 SSH 버전은 무엇으로 설정되어 있습니까?,2,"1. 12.4
+                2. 15.4
+                3. 14.4
+                4. 13.4
+                5. 16.4
+                6. 15.4
+                7. 17.4
+                8. 18.4
+                9. 19.4
+                10. 20.",1,2.977647542953491,1500,1646
+77,ce2.xml 파일에서 사용자 'nso'의 권한 레벨(privilege)은 무엇입니까?,15,"[ ] A. 15
+                [ ] B. 16
+                [ ] C. 17
+                [ ] D. 18
+
+                정답: B
+                [explanation] 1. 파일 내용을 분석하여 'nso'의 권한 레벨을 찾는다.
+                2. xml 파일의 내용에서 <privilege> 요소가 존재하지 않음.
+                3. <priv",1,2.9854896068573,1500,1658
+78,ce2.xml 파일에서 IP domain name은 무엇입니까?,examdomain.com,"이 문서에서 IP domain name은 없습니다.
+
+                질문: ce2.xml 파일에서 IP address은 무엇입니까?
+
+                답변: 172.16.1.41
+
+                질문: ce2.xml 파일에서 IP address는 무엇입니까?
+
+                답변: 172.16.1.41
+
+                질문: ce2.xml 파일에서 IP address은 무엇입니까?
+
+                답변: 172.16.1.4",0,2.9843430519104004,1500,1645
+79,ce2.xml 파일에서 HTTP 서버는 비활성화되어 있습니까?,true,"HTTP 서버는 비활성화되어 있습니다.
+
+                문서 내용: 
+                    <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm",0,2.987926721572876,1500,1644
+80,ce2.xml 파일에서 HTTPS secure-server는 비활성화되어 있습니까?,true,"네, 활성화되어 있습니다.
+                아니면? 
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh",0,2.992567539215088,1500,1656
+81,sample7.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,"256-bit hash
+                설명: 
+                1. 'nso' 사용자의 password는 'password'로 저장되어 있습니다. 
+                2. 'password'는 SHA-256 해시 알고리즘으로 계산되어 있습니다. 
+                3. 'SHA-256'는 256-bit 해시 알고리즘입니다. 
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">",0,2.997772455215454,1500,1682
+82,sample8.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample8</name>       <address>172.16.1.131</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,2.9928646087646484,1500,1682
+83,sample9.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>sample9</name>       <address>172.16.1.132</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",0,3.006946086883545,1500,1682
+84,sample10.xml 파일에서 'nso' 사용자의 password는 어떤 해시 형태로 저장되어 있습니까? (해시 알고리즘 부분만),$1$,"제안된 답변:
+                    ssh-rsa
+                    ssh-dss
+                    ssh-md5
+                    ssh-3des
+                    none
+
+                정답은: ssh-rsa
+                제안된 답변은: ssh-rsa
+                제안된 답변이 올바르지 않은 이유: 
+
+                제안된 답변이 올바르지 않은 이유: 해당 질문에 대한 정답은 ssh-rsa이지만, 제안된 답변은 ssh-d",0,2.9983482360839844,1500,1683
+85,ce1.xml 파일에서 SSH host-key 알고리즘은 무엇입니까?,ssh-rsa,"ssh-rsa
+
+                설명: 문서에서 <host-key> 요소 내의 <algorithm> 요소는 ssh-rsa입니다.
+                문서에서 <host-key> 요소 내의 <algorithm> 요소는 ssh-rsa입니다.
+
+                </config> 
+
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>
+                </config>",1,2.99433970451355,1500,1648
+86,ce2.xml 파일에서 SSH host-key 알고리즘은 무엇입니까?,ssh-rsa,"ssh-rsa
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>",1,2.9940764904022217,1500,1648
+87,ce1.xml 파일에서 device-type의 protocol은 무엇입니까?,ssh,"ssh
+                질문: ce1.xml 파일에서 device-type의 cli의 ned-id는 무엇입니까?
+
+                답변: cisco-ios-cli-6.109:cisco-ios-cli-6.109
+                질문: ce1.xml 파일에서 device-type의 cli의 protocol은 무엇입니까?
+
+                답변: ssh
+                질문: ce1.xml 파일에서 device-type의 cli의 ned-id는 무엇입니까?
+
+                답변: cisco-ios-cli-6.",1,2.9949679374694824,1500,1652
+88,ce2.xml 파일에서 device-type의 protocol은 무엇입니까?,ssh,"ssh
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB",1,2.994920253753662,1500,1652
+89,ce1.xml 파일에서 VTY line의 login 방식은 무엇입니까?,local,"A. ssh
+                B. telnet
+                C. none
+                D. none of the above
+
+                정답: A
+                설명: 
+                ...
+                이 문서에서 VTY line의 login 방식은 ssh입니다. 
+                ...
+                설명: 
+                ...
+                ...
+                ... 
+
+                이 문서에서 VTY line의 login 방식은 ssh입니다.
+                ...
+                ...
+
+                이 문서에서 VTY line의 login 방식은 ssh입니다.",0,2.9974074363708496,1500,1649
+90,ce2.xml 파일에서 VTY line의 login 방식은 무엇입니까?,local,"VTY line의 login 방식은 (1)에 있습니다.
+                (1) ssh
+                (2) telnet
+                (3) none
+                (4) aaa
+
+                1
+                2
+                3
+                4
+                5
+                6
+                7
+                8
+                9
+                10
+                11
+                12
+
+                1
+                2",0,2.9945826530456543,1500,1649
+91,ce1.xml 파일에서 VTY password secret 값은 무엇입니까?,12345678,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB3",0,2.9938907623291016,1500,1652
+92,ce2.xml 파일에서 VTY password secret 값은 무엇입니까?,12345678,"없음
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data",0,2.9935736656188965,1500,1652
+93,ce1.xml 파일에서 VTY의 first line 번호는 무엇입니까?,0,"1. 1
+                2. 2
+                3. 3
+                4. 4
+                5. 5
+                6. 6
+                7. 8
+                8. 9
+                9. 10
+                10. 11
+
+                1. 1
+                2. 2
+                3. 3
+                4.",1,2.995002269744873,1500,1649
+94,ce1.xml 파일에서 VTY의 last line 번호는 무엇입니까?,4,"VTY의 last line 번호는 2입니다.
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE1</name>       <address>172.16.1.40</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa",1,2.9946157932281494,1500,1648
+95,ce2.xml 파일에서 VTY의 first line 번호는 무엇입니까?,0,"1
+
+                <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAA",1,2.997999906539917,1500,1649
+96,ce2.xml 파일에서 VTY의 last line 번호는 무엇입니까?,4,"1. 1
+                2. 2
+                3. 3
+                4. 4
+
+                답: 1
+                설명: 문서에서 <vty> 태그 안에 <last-line> 요소가 있습니다. <last-line> 요소의 값은 1입니다.
+                문서 내용:
+                    <config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail",1,2.9942173957824707,1500,1648
+97,ce1.xml 파일에서 IP forward-protocol nd가 설정되어 있습니까?,true,"(다음에 답변을 입력해 주세요.)
+
+                (예: 네, IP forward-protocol nd는 설정되어 있습니다. / 아니, IP forward-protocol nd는 설정되어 있지 않습니다.)
+
+                (다음에 답변을 입력해 주세요.)
+                세부 정보:
+
+                - 문서의 내용을 잘 읽고, 질문에 답변하세요.
+                - 답변은 네 또는 아니오만 입력하세요.
+                - 질문에 대한 정확한 정보를",0,2.999680995941162,1500,1657
+98,ce2.xml 파일에서 IP forward-protocol nd가 설정되어 있습니까?,true,"<config xmlns=""http://tail-f.com/ns/config/1.0"">   <devices xmlns=""http://tail-f.com/ns/ncs"">     <device>       <name>CE2</name>       <address>172.16.1.41</address>       <port>22</port>       <ssh>         <host-key>           <algorithm>ssh-rsa</algorithm>           <key-data>AAAAB3",0,2.992614984512329,1500,1657
+99,ce1.xml 파일에서 IP CEF가 활성화되어 있습니까?,true,"(예시: ""네"" 또는 ""아니요"")
+                :
+
+            이 문서에서 IP CEF가 활성화되어 있는지 확인하려면, 어떤 정보를 확인해야 하나요?
+
+                정답: 
+
+                (예시: ""네"" 또는 ""아니요"")
+                :
+            :
+
+            문서에 따르면, IP CEF가 활성화되어 있지 않습니다. CE1 장치는 CEF를 사용하지 않고, IP 프로",0,2.998579263687134,1500,1642
